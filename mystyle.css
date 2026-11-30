@@ -1,5 +1,25 @@
 
 
+
+
+
+.hamburger-icon {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 20px;
+  height: 20px;
+}
+
+.hamburger-icon span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 2px;
+}
+
   /* Award Categories Section Start */
 
     /* main section */
@@ -1241,7 +1261,7 @@ a{
     position: relative;
     overflow: hidden;
     /* padding-top: 120px; */
-    padding-bottom: 90px;
+    /* padding-bottom: 90px; */
     background: var(--overlay-bg);
   }
 
@@ -1269,6 +1289,7 @@ a{
     color: #324980 !important;
     border-color: rgb(42 56 95) !important;
     background: #fff !important;
+        margin-right: -50px;
 }
 
 
