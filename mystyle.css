@@ -9,7 +9,7 @@
   justify-content: center;
   gap: 5px;
   width: 20px;
-  height: 20px;
+  height: 25px;
 }
 
 .hamburger-icon span {
@@ -1287,9 +1287,9 @@ a{
 
   header.site-nav:not(.scrolled) .menu-trigger {
     color: #324980 !important;
-    border-color: rgb(42 56 95) !important;
-    background: #fff !important;
-        margin-right: -50px;
+    /* border-color: rgb(42 56 95) !important;
+    background: #fff !important; */
+    margin-right: -50px;
 }
 
 
