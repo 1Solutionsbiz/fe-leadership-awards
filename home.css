@@ -61,8 +61,6 @@ h2, h3, .crit-partner strong { font-optical-sizing: none; }
 .about { padding: calc(18 * var(--u)) calc(15 * var(--u)) calc(30 * var(--u)) calc(20 * var(--u)); }
 .about .panel { min-height: calc(780 * var(--u)); padding: calc(126 * var(--u)) calc(150 * var(--u)) calc(110 * var(--u)); text-align: center; }
 .arch { position: absolute; left: 50%; top: 0; transform: translateX(-50%); width: calc(974 * var(--u)); height: calc(775 * var(--u)); color: rgba(190,212,255,.42); mask-image: linear-gradient(transparent 2%, #000 45%); }
-.about-title img { width: calc(390 * var(--u)); height: auto; margin: 0 auto; }
-.about-title span { display: block; font: 700 calc(71 * var(--u))/1.1 var(--serif); text-transform: uppercase; margin-top: calc(8 * var(--u)); }
 .about .rule { border-radius: 0; margin-top: calc(6 * var(--u)); height: max(4px, calc(9 * var(--u))); }
 .about-copy { max-width: calc(960 * var(--u)); margin: calc(38 * var(--u)) auto 0; font-size: max(15px, calc(20.5 * var(--u))); font-weight: 500; line-height: 1.32; text-wrap: balance; }
 .about-copy p:first-child { max-width: calc(830 * var(--u)); margin-inline: auto; }
@@ -230,7 +228,6 @@ dialog::backdrop { background: rgba(8,14,40,.72); }
   .title, .title.light, .title.lined { font-size: 30px; }
   .rule, .about-copy p + p::before { width: 90px; } .about-copy p + p::before { margin: 16px auto; }
   .about .panel { padding: 64px 22px 72px; }
-  .about-title img { width: 230px; } .about-title span { font-size: 30px; }
   .about-copy { max-width: none; margin-top: 24px; font-size: 16px; line-height: 1.5; text-wrap: pretty; } .about-copy p:first-child { max-width: none; }
   .arch { width: 96%; height: 92%; opacity: .5; }
   .categories .panel { padding: 24px 14px 26px; }
