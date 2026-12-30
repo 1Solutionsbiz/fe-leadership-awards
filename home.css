@@ -147,10 +147,7 @@ h2, h3, .crit-partner strong { font-optical-sizing: none; }
 .crit-partner img { width: calc(196 * var(--u)); height: calc(150 * var(--u)); padding: calc(14 * var(--u)); object-fit: contain; background: #fff; border-radius: calc(24 * var(--u)); }
 
 /* about Financial Express */
-.fe-info { position: relative; overflow: hidden; min-height: calc(518 * var(--u)); padding: calc(74 * var(--u)) calc(150 * var(--u)) calc(135 * var(--u)) calc(44 * var(--u)); background: #fff url("img/home/building-wave.jpg") bottom / 100% auto no-repeat; }
-.fe-info .rings { color: #e4e8ef; width: calc(440 * var(--u)); height: calc(440 * var(--u)); }
-.rings.side-l { left: calc(-400 * var(--u)); top: calc(-120 * var(--u)); }
-.rings.side-r { right: calc(-270 * var(--u)); top: 0; }
+.fe-info { padding: calc(74 * var(--u)) calc(150 * var(--u)) calc(74 * var(--u)) calc(44 * var(--u)); background: #fff; }
 .fe-info-grid { position: relative; display: grid; grid-template-columns: calc(475 * var(--u)) 1fr; gap: calc(50 * var(--u)); }
 .fe-info-grid > img { width: 100%; height: auto; margin-top: calc(90 * var(--u)); }
 .fe-info-copy { padding-left: calc(42 * var(--u)); border-left: 2px solid #1c3f8e; font-size: max(15px, calc(19 * var(--u))); font-weight: 500; line-height: 1.38; }
@@ -257,7 +254,7 @@ dialog::backdrop { background: rgba(8,14,40,.72); }
   .crit-card h3 { min-height: 0; font-size: 20px; } .crit-card p { max-width: 22em; font-size: 16px; }
   .crit-card:not(:last-child)::after { width: 30px; height: 30px; top: auto; bottom: -33px; right: calc(50% - 15px); transform: rotate(90deg); }
   .crit-partner { margin: 0; padding: 18px; border-radius: 20px; gap: 12px; } .crit-partner div { padding-left: 14px; } .crit-partner strong { font-size: 25px; } .crit-partner img { width: 104px; height: 88px; padding: 8px; border-radius: 12px; }
-  .fe-info { padding: 44px 20px 150px; background-size: 200% auto; background-position: left bottom; } .fe-info-grid { grid-template-columns: 1fr; gap: 26px; } .fe-info-grid > img { margin: 0 auto; width: 280px; }
+  .fe-info { padding: 44px 20px; } .fe-info-grid { grid-template-columns: 1fr; gap: 26px; } .fe-info-grid > img { margin: 0 auto; width: 280px; }
   .fe-info-copy { padding: 0; border: 0; font-size: 16px; } .fe-info-copy p + p { margin-top: 12px; } .fe-info-copy .pill { margin-left: 0; border-radius: 16px; font-size: 1em; }
   .contact .panel { padding: 30px 16px 34px; } .contact-logo { position: relative; left: 0; top: 0; width: 150px; margin: 0 0 30px; }
   .contact-grid { grid-template-columns: 1fr; gap: 26px; } .contact-text h2, .contact-text .rule, .contact-text p { margin-left: 0; } .contact-text h2 { font-size: 36px; } .contact-text .rule { width: 56px; }
